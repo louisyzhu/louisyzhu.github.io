@@ -141,9 +141,17 @@ RESEARCH
   study (UCL CS), study design complete. Not in preparation.
 
 EXPERIENCE
-- From December 2026 (incoming). AI Development Assistant, Oxford University Press, Oxford.
-  Selected to extend L2-Bench, OUP's framework for evaluating large language models on
-  language-learning tasks, to Mandarin Chinese learners. Not yet started.
+- December 2026 to present. AI Evaluation Research Intern, L2-Bench, Oxford University
+  Press. Built the first Mandarin Chinese extension of L2-Bench, OUP's 1,000-task LLM
+  benchmark for second-language education, and led its evaluation and measurement
+  workstream in a team of three. Multi-provider eval harness (Amazon Bedrock, Fireworks,
+  Gemini) with rubric-based LLM-as-a-judge grading at temperature 0, truncation recovery
+  and verdict logging; 1,584 criterion-level judgements. Generalisability study (ICC 0.48
+  to 0.60); decision study (minimum detectable effect 10.5 points at 12 tasks, 5 points at
+  54 tasks); judge test-retest of 502 verdicts (89.8% agreement, kappa 0.74); 72 of 95
+  failed criteria traced to rubric layers inherited from English; run-to-run noise flipped
+  the model ranking on 4 of 12 tasks. First author of a 26-page technical report presented
+  to the L2-Bench research team. Do not describe the kind of internship scheme.
 - 2026- (from June). Research project, benchmark measurement, LSE Department of Statistics
   (mentors Dr Marcos Barreto and Dr Thomas Robinson). Built the analysis end to end in
   Python and extended it into the One Capability manuscript, now under review at ICLR 2027.
