@@ -69,32 +69,36 @@ RESEARCH
     tree-learner reversal.
   * "The Price of Intelligence: A Quality-Adjusted Price Index for AI Services" (Q4). Builds
     a quality-adjusted price index for AI inference on an IRT-estimated capability scale and
-    audits that scale before relying on it. Quality-adjusted inference prices fell several
-    times faster than matched-model methods record; the figures follow with arXiv v2 in
-    November. STATE NO NUMBERS FOR THIS PAPER. Pre-registered validity audit (DOI
+    audits that scale before relying on it. At fixed capability, posted prices per token fell
+    by about 40% a year from January 2025 to July 2026 (95% interval 10% to 59%), against 7%
+    in a matched-model index. Always give the interval with the 40%. The data do not
+    establish a fall per completed task. Pre-registered validity audit (DOI
     10.17605/OSF.IO/5UQJ2); "pre-registered" applies to the audit only. Accepted, NeurIPS
     2026 EconML workshop; journal version in preparation for the Review of Income and
-    Wealth. Preprint arXiv:2608.29843; dataset DOI 10.5281/zenodo.22177190, mirrored on
-    Hugging Face. A measurement paper about a price index, not evidence of productivity.
+    Wealth. Preprint arXiv:2608.29843 (v2); dataset DOI 10.5281/zenodo.22177190, mirrored on
+    Hugging Face. Project page louisyzhu.github.io/price-of-intelligence. A measurement paper about a price index, not evidence of productivity.
   * "A Score Should Travel With Its Repair History" (Q4). Position paper, accepted, NeurIPS
     2026 Workshop on AI for Meta-Science. Argues from the lifecycle of MMLU that a benchmark
     score should travel with its repair history, meaning which errors were found, which were
     repaired, and which version a reported model was evaluated on. Derived from the MMLU
     dissertation. Full version in preparation for the ICML 2027 Position Paper Track.
     SocArXiv preprint DOI 10.31235/osf.io/7bg8r_v2. State no counts from this paper.
+    Project page louisyzhu.github.io/score-repair-history.
   * "Silent Revision: Measuring Undisclosed Change in the Safety Frameworks of Frontier AI
     Developers" (Q4). Versioned, hash-pinned corpus of the safety frameworks published by
     twelve frontier developers; 710 commitment instances traced across twelve consecutive
-    version pairs. Under the strict criterion 67% of material changes (95% CI 62% to 72%)
-    are not identifiable from the developer's own account; under the lenient criterion 53%.
-    Always give the criterion with the rate. Preprint arXiv:2609.08789. UNDER REVIEW,
+    version pairs. Under the strict criterion 64% of material changes (95% CI 59% to 69%)
+    are not identifiable from the developer's own account; under the lenient criterion 30%.
+    Always give the criterion with the rate. Preprint arXiv:2609.08789 (v2). UNDER REVIEW,
     ACM FAccT 2027 (submitted October 2026). Corpus and code DOI 10.5281/zenodo.22670700 and
-    github.com/louisyzhu/frontier-safety-framework-corpus. No claim about developers' intent.
+    github.com/louisyzhu/frontier-safety-framework-corpus. Project page
+    louisyzhu.github.io/frontier-safety-framework-corpus. No claim about developers' intent.
   * "Three Ways Classical Test Theory Can Mislead About LLM Judges" (Q1). When reliability
     statistics answer the wrong question in LLM-judge pipelines; empirical item bank and
     simulation studies, statistically reproduced. Preprint arXiv:2609.29709 (v2); full
     version in preparation for NeurIPS 2027 Evaluations and Datasets. Code at
-    github.com/louisyzhu/llm-judge-reliability.
+    github.com/louisyzhu/llm-judge-reliability. Project page
+    louisyzhu.github.io/llm-judge-reliability.
   * "From Advisor to Voting Teammate". Workshop paper, Workshop on Human-Agent
     Collaboration at CHI 2026 (Tian, Zhang, Zhu and colleagues). Agent-based simulation,
     1.1M runs, of how an AI agent's institutional role and information access affect
