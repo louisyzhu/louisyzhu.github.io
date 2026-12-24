@@ -1375,3 +1375,20 @@ h4.pub-title, h4.wl-title { margin: 0; font-weight: 600; }
 
 /* eight logos: spread evenly across one row on wide screens */
 @media (min-width: 52rem) { .orgs { justify-content: space-between; gap: 1.5rem; } }
+
+/* portrait: right of the hero text on wide screens, above it on small ones */
+.hero-row { display: flex; justify-content: space-between; align-items: flex-start; gap: 3rem; }
+.hero-row .hero { flex: 0 1 46rem; min-width: 0; }
+.portrait {
+  flex: 0 0 auto;
+  width: 18rem;
+  height: auto;
+  margin-top: calc(var(--line) * 1.5);
+  border: 1px solid var(--rule);
+  border-radius: 2px;
+}
+@media (max-width: 64rem) {
+  .hero-row { flex-direction: column; gap: 0; }
+  .hero-row .hero { flex: 0 0 auto; padding-top: var(--line); }
+  .portrait { order: -1; width: 9rem; }
+}
