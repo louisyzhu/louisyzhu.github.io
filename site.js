@@ -136,7 +136,9 @@
     document.querySelectorAll('.pop.is-open').forEach(function (p) {
       if (p !== pop) { p.classList.remove('is-open'); setExpanded(p, false); }
     });
-    if (pop && !e.target.closest('.pop-body')) {
+    /* on touch, :hover shows the note before the click arrives, so the
+       first click can land on the note itself. That click pins it open. */
+    if (pop && (!e.target.closest('.pop-body') || !pop.classList.contains('is-open'))) {
       pop.classList.toggle('is-open');
       setExpanded(pop, pop.classList.contains('is-open'));
     }

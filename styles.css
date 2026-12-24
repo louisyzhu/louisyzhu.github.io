@@ -662,7 +662,7 @@ h3 { font-size: 21px; line-height: var(--line); }
 .rv { opacity: 0; translate: 0 10px; }
 .rv.in {
   opacity: 1;
-  translate: 0 0;
+  translate: none;   /* any other value would trap the fixed notes on phones */
   transition:
     opacity 550ms var(--ease-quiet) calc(var(--rvi, 0) * 60ms),
     translate 550ms var(--ease-quiet) calc(var(--rvi, 0) * 60ms);
@@ -809,7 +809,8 @@ a:not([href]) { text-decoration: none; color: var(--ink-2); cursor: default; }
   gap: 7.5px;
   transition: border-color 200ms var(--ease-quiet), translate 200ms var(--ease-quiet);
 }
-.pub:hover { border-color: var(--rule-strong); translate: 0 -2px; }
+.pub:hover { border-color: var(--rule-strong); }
+@media (hover: hover) { .pub:hover { translate: 0 -2px; } }
 .pub-title { font-size: 19px; line-height: 26px; }
 .pub-title a { text-decoration-color: var(--rule-strong); }
 .pub-title a[href]:hover { text-decoration-color: var(--signal); }
