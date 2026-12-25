@@ -63,7 +63,8 @@ RESEARCH
     the advantage reverses for tree learners. Hypotheses pre-specified; analysis plan
     deposited retrospectively (DOI 10.17605/OSF.IO/VD34J). Preprint arXiv:2608.29420 (v2).
     Under review at ICLR 2027. Began as a research project at LSE Statistics, mentors
-    Dr Marcos Barreto and Dr Thomas Robinson. Code at
+    Dr Marcos Barreto and Dr Thomas Robinson. Project page at
+    louisyzhu.github.io/frontier-ai-economic-validity. Code at
     github.com/louisyzhu/frontier-ai-economic-validity. Never call it pre-registered, never
     say "incremental validity", and never state the predictive result without the
     tree-learner reversal.
