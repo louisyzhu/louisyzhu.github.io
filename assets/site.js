@@ -93,24 +93,12 @@ if (box) {
   $('#hint').onclick = () => { const c = open()[0]; if (!c) return; t0.at ||= Date.now(); t0.hints++; put(letterOf(c.code), c); };
   if (keep('morse')) { for (const c of letters()) { c.n.value = letterOf(c.code); c.n.readOnly = true; c.classList.add('ok'); } done(true); }
 
-  /* short notes are dots and long notes are dashes */
-  const TUNE = [329.63, 392, 440, 523.25, 587.33, 146.83, 523.25, 440, 392, 130.81, 587.33, 659.25, 523.25, 146.83, 440, 392, 196, 329.63, 392, 130.81, 440, 523.25];
-  let ac, timers = []; const btn = $('#play'), word = btn.querySelector('span');
-  const stop = () => { timers.forEach(clearTimeout); timers = []; ac?.close(); ac = null; cells.forEach(c => c.classList.remove('on')); word.textContent = 'Play it'; };
+  /* a short piano piece: each letter's dots are short notes and its dashes long ones (tune-CREDITS.txt) */
+  const btn = $('#play'), word = btn.querySelector('span'), at = box.dataset.at.split(' ').map(Number); let song;
+  const light = () => { const t = song.currentTime, i = song.paused || t >= at[cells.length] ? -1 : at.findLastIndex(s => s <= t); cells.forEach((c, k) => c.classList.toggle('on', k === i)); if (!song.paused) requestAnimationFrame(light); };
   btn.onclick = () => {
-    if (ac) return stop();
-    ac = new (window.AudioContext || window.webkitAudioContext)(); const out = ac.createDynamicsCompressor(), low = ac.createBiquadFilter(); low.type = 'lowpass'; low.frequency.value = 2600; low.connect(out); out.connect(ac.destination);
-    const U = .078; let t = ac.currentTime + .08; const t1 = t; word.textContent = 'Stop';
-    cells.forEach((c, i) => {
-      const from = t;
-      for (const s of c.code) {
-        const d = s === '.' ? U : 3 * U;
-        [[1, .2, 'triangle'], [2, .05, 'sine'], [3, .02, 'sine']].forEach(([h, g, type]) => { const o = ac.createOscillator(), v = ac.createGain(); o.type = type; o.frequency.value = TUNE[i] * h; v.gain.setValueAtTime(0, t); v.gain.linearRampToValueAtTime(g, t + .006); v.gain.exponentialRampToValueAtTime(.0004, t + d + .5); o.connect(v).connect(low); o.start(t); o.stop(t + d + .55); });
-        t += d + U;
-      }
-      timers.push(setTimeout(() => c.classList.add('on'), (from - t1) * 1000), setTimeout(() => c.classList.remove('on'), (t - t1) * 1000)); t += 2 * U;
-    });
-    timers.push(setTimeout(stop, (t - t1 + .7) * 1000));
+    if (!song) { song = new Audio(box.dataset.tune); song.onplay = () => { word.textContent = 'Stop'; light(); }; song.onpause = song.onended = () => { word.textContent = 'Play it'; light(); song.currentTime = 0; }; }
+    song.paused ? song.play().catch(() => {}) : song.pause();
   };
 }
 
