@@ -1,516 +1,108 @@
 <!doctype html>
-<html lang="en">
+<html lang="en-GB">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Louis Yiven Zhu</title>
-<meta name="description" content="Louis Yiven Zhu studies how to make evaluations of frontier AI trustworthy for real-world deployment, with a focus on measurement validity. MSc student, Oxford Internet Institute.">
-<meta name="theme-color" content="#FAF9F6">
-
+<meta name="description" content="I study whether the scores of AI models deserve the trust people put in them. MSc student at the Oxford Internet Institute.">
 <link rel="canonical" href="https://louisyzhu.github.io/">
-<meta name="author" content="Louis Yiven Zhu">
-
-<!-- who this page is about, for search engines -->
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Person",
-  "name": "Louis Yiven Zhu",
-  "alternateName": ["Louis Zhu", "Yiven Zhu"],
-  "url": "https://louisyzhu.github.io/",
-  "image": "https://louisyzhu.github.io/img/louis.jpg",
-  "description": "Studies how to make evaluations of frontier AI trustworthy for real-world deployment, with a focus on measurement validity.",
-  "jobTitle": "MSc student, Oxford Internet Institute",
-  "affiliation": { "@type": "CollegeOrUniversity", "name": "Oxford Internet Institute, University of Oxford" },
-  "alumniOf": [
-    { "@type": "CollegeOrUniversity", "name": "UCL" },
-    { "@type": "CollegeOrUniversity", "name": "University of London" }
-  ],
-  "knowsAbout": ["AI evaluation", "measurement validity", "predictive validity", "benchmarking", "psychometrics", "LLM-as-judge", "human-AI interaction", "agentic AI", "economics and governance of AI"],
-  "email": "mailto:louis.zhu@oii.ox.ac.uk",
-  "sameAs": [
-    "https://www.oii.ox.ac.uk/people/profiles/louis-yiven-zhu/",
-    "https://www.linkedin.com/in/yiven-z",
-    "https://scholar.google.com/citations?user=XCeO1nIAAAAJ",
-    "https://github.com/louisyzhu",
-    "https://orcid.org/0009-0001-5579-0340"
-  ]
-}
-</script>
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://louisyzhu.github.io/">
 <meta property="og:title" content="Louis Yiven Zhu">
-<meta property="og:description" content="Trustworthy evaluation of frontier AI · measurement validity · Oxford Internet Institute">
-<meta property="og:image" content="https://louisyzhu.github.io/img/og.png">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Louis Yiven Zhu">
-<meta name="twitter:description" content="Trustworthy evaluation of frontier AI · measurement validity · Oxford Internet Institute">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%23FAF9F6'/%3E%3Cg fill='%231B4B57'%3E%3Crect x='1' y='1' width='3' height='3'/%3E%3Crect x='5' y='1' width='3' height='3'/%3E%3Crect x='9' y='1' width='3' height='3' opacity='.55'/%3E%3Crect x='13' y='1' width='2' height='3' opacity='.2'/%3E%3Crect x='1' y='5' width='3' height='3'/%3E%3Crect x='5' y='5' width='3' height='3' opacity='.55'/%3E%3Crect x='9' y='5' width='3' height='3' opacity='.2'/%3E%3Crect x='1' y='9' width='3' height='3' opacity='.55'/%3E%3Crect x='5' y='9' width='3' height='3' opacity='.2'/%3E%3Crect x='1' y='13' width='3' height='2' opacity='.2'/%3E%3C/g%3E%3C/svg%3E">
-
-<!-- runs before first paint so a stored theme never flashes -->
-<script>var t=localStorage.getItem('theme');if(t)document.documentElement.style.colorScheme=t;</script>
-
-<link rel="preload" href="fonts/spectral-400.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="fonts/spectral-600.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="fonts/public-sans-var.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="fonts/plex-mono-400.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="styles.css?v=20261225a">
+<meta property="og:description" content="I study whether the scores of AI models deserve the trust people put in them. MSc student at the Oxford Internet Institute.">
+<meta property="og:image" content="https://louisyzhu.github.io/assets/card.jpg">
+<script>document.documentElement.dataset.theme=(function(){try{return localStorage.getItem('theme')}catch(e){}})()||(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light')</script>
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/site.css?v=15521676">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Louis Yiven Zhu", "alternateName": ["Louis Zhu", "Yiven Zhu"], "url": "https://louisyzhu.github.io/", "image": "https://louisyzhu.github.io/assets/louis.jpg", "description": "Studies how to make evaluations of frontier AI trustworthy, with a focus on measurement validity.", "jobTitle": "MSc student, Oxford Internet Institute", "affiliation": {"@type": "CollegeOrUniversity", "name": "Oxford Internet Institute, University of Oxford"}, "alumniOf": [{"@type": "CollegeOrUniversity", "name": "UCL"}], "sameAs": ["https://www.oii.ox.ac.uk/people/profiles/louis-yiven-zhu/", "https://www.linkedin.com/in/yiven-z", "https://scholar.google.com/citations?user=XCeO1nIAAAAJ&hl=en", "https://github.com/louisyzhu", "https://orcid.org/0009-0001-5579-0340", "https://huggingface.co/louisyzhu"]}</script>
 </head>
-<body id="top">
-
-<svg style="display:none" aria-hidden="true">
-  <symbol id="i-cap" viewBox="0 0 24 24"><path d="M3 9.5L12 5l9 4.5-9 4.5-9-4.5z"/><path d="M7 11.8V16c1.8 1.6 8.2 1.6 10 0v-4.2"/></symbol>
-  <symbol id="i-award" viewBox="0 0 24 24"><circle cx="12" cy="9.5" r="5"/><path d="M9 13.8L7.5 20l4.5-2.4L16.5 20 15 13.8"/></symbol>
-  <symbol id="i-doc" viewBox="0 0 24 24"><path d="M6.5 3.5h7L18 8v12.5H6.5z"/><path d="M13.5 3.5V8H18"/><path d="M9 12.5h6M9 15.5h6"/></symbol>
-  <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 4v16h16"/><path d="M7.5 14.5l4-4.5 3 2.5 5-6"/></symbol>
-  <symbol id="i-box" viewBox="0 0 24 24"><path d="M4.5 8L12 4l7.5 4v8L12 20l-7.5-4z"/><path d="M4.5 8L12 12l7.5-4M12 12v8"/></symbol>
-  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3.5l7 2.8V12c0 4.5-3 7-7 8.5-4-1.5-7-4-7-8.5V6.3z"/><path d="M9 11.8l2.2 2.2 4-4.4"/></symbol>
-  <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 6.5C10 4.8 7 4.5 4 5v13c3-.5 6-.2 8 1.5 2-1.7 5-2 8-1.5V5c-3-.5-6-.2-8 1.5z"/><path d="M12 6.5v13"/></symbol>
-  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="4" y="6.5" width="16" height="12" rx="1.5"/><path d="M4.5 8l7.5 5.5L19.5 8"/></symbol>
-  <symbol id="i-moon" viewBox="0 0 24 24"><path d="M19.5 13.5A7.8 7.8 0 1110.5 4.5a6.2 6.2 0 009 9z"/></symbol>
-</svg>
-
-<a class="skip-link" href="#research">Skip to content</a>
-<div class="progress" aria-hidden="true"><b></b></div>
-
-<div class="topbar">
-  <p class="wordmark"><a href="#top">Louis Yiven Zhu</a></p>
-  <nav aria-label="Primary">
-    <a href="#research">research</a>
-    <a href="#experience">experience</a>
-    <a href="#talks">talks</a>
-    <a href="#recognition">recognition</a>
-    <a href="#contact">contact</a>
-    <button class="icon-btn" id="theme" type="button" aria-label="Invert colours"><svg class="icon"><use href="#i-moon"/></svg></button>
-  </nav>
-</div>
-
-<!-- ================================================================
-     HERO, a generative illustration.
-     A three-dimensional ASCII landscape drawn only in typed characters.
-     It encodes no data: the benchmark names are labels on an imaginary
-     terrain. Hover bends it, dragging changes the view, and clicking
-     sends a pulse across the surface.
-     ================================================================ -->
-<header class="hero-wrap" id="intro">
-  <figure class="banner" id="field" data-scene="frontier" role="img" tabindex="0" aria-label="A decorative, generative ASCII landscape. It encodes no data: the benchmark names are labels on an imaginary terrain. Hover deforms the surface, drag horizontally to orbit through 360 degrees, and click to send a pulse. Arrow keys orbit the scene and Enter sends the same pulse.">
-    <noscript><style>.banner .stack{display:none}.banner{border:0}</style></noscript>
-    <div class="banner-head" aria-hidden="true">
-      <span>Generative ASCII illustration &middot; not data</span>
-      <span class="hint frontier-readout">drag to orbit 360&deg; &middot; click to test</span>
-    </div>
-    <div class="stack" aria-hidden="true">
-      <pre class="l-far"></pre>
-      <pre class="l-ghost"></pre>
-      <pre class="l-mid"></pre>
-      <pre class="l-near"></pre>
-      <pre class="crest"></pre>
-      <div class="mist"></div>
-    </div>
-  </figure>
-
-  <div class="hero">
-    <p class="eyebrow"><span>Oxford Internet Institute</span><span class="eyebrow-sep" aria-hidden="true">/</span><span>AI Evaluation</span></p>
-    <h1 class="sec-h"><span class="n">00</span>Who am I</h1>
-    <img class="portrait" src="img/louis.jpg?v=2" width="640" height="800" alt="Portrait of Louis Yiven Zhu">
-    <p class="lede">I&rsquo;m Louis, an MSc student at the Oxford Internet Institute. I study how to make evaluations of frontier AI trustworthy for real-world deployment, with a focus on measurement validity. My research examines the evaluation pipeline, from task design and agentic scaffolds to LLM-based graders.</p>
-    <p class="hero-more">I ask how reasoning capabilities are measured and whether benchmark scores are reliable, interpretable and <em>predictive of performance in high-stakes human-AI settings</em> such as healthcare. Drawing on psychometrics, statistics and machine learning, I develop and validate evaluation methods that strengthen the evidence behind claims of AI capability and safety. Capability measures also underpin my work on the economics of AI, from inference pricing to labour markets.</p>
-    <p class="offdesk"><span>ice hockey</span><span>alpine ski racing</span><span>piano</span></p>
-    <div class="utility">
-      <a href="Louis_Zhu_CV_Oct2026.pdf">CV</a>
-      <a class="ext" href="https://www.oii.ox.ac.uk/people/profiles/louis-yiven-zhu/">OII profile</a>
-      <a class="ext" href="https://www.linkedin.com/in/yiven-z">LinkedIn</a>
-      <a class="ext" href="https://scholar.google.com/citations?user=XCeO1nIAAAAJ&amp;hl=en">Google Scholar</a>
-      <a class="ext" href="https://github.com/louisyzhu">GitHub</a>
-      <a class="ext" href="https://orcid.org/0009-0001-5579-0340">ORCID</a>
-      <a href="mailto:louis.zhu@oii.ox.ac.uk">Email</a>
-    </div>
-  </div>
-
-  <ul class="facts">
-    <li class="fact"><svg class="icon"><use href="#i-cap"/></svg><span class="fact-k">University of Oxford</span><span class="fact-v">MSc, Oxford Internet Institute &middot; 2026&ndash;27</span></li>
-    <li class="fact"><svg class="icon"><use href="#i-book"/></svg><span class="fact-k">UCL</span><span class="fact-v">BSc, Science &amp; Technology Studies &middot; 2023&ndash;26</span></li>
-    <li class="fact"><svg class="icon"><use href="#i-doc"/></svg><span class="fact-k">University of London</span><span class="fact-v">BSc, Economics and Finance &middot; 2023&ndash;26</span></li>
-    <li class="fact"><svg class="icon"><use href="#i-chart"/></svg><span class="fact-k">Data Science &amp; ML</span><span class="fact-v">MITx &middot; LSE &middot; University of Oxford</span></li>
-  </ul>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+<a class="me" href="./" aria-current="page">Louis Yiven Zhu</a>
+<a href="papers/">Papers</a>
+<a href="experience/">Experience</a>
+<a href="assets/Louis_Zhu_CV.pdf">CV</a>
+<button class="theme" type="button" aria-label="Switch theme"><svg class="i moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401" /></svg><svg class="i sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4" /> <path d="M12 2v2" /> <path d="M12 20v2" /> <path d="m4.93 4.93 1.41 1.41" /> <path d="m17.66 17.66 1.41 1.41" /> <path d="M2 12h2" /> <path d="M20 12h2" /> <path d="m6.34 17.66-1.41 1.41" /> <path d="m19.07 4.93-1.41 1.41" /></svg></button>
 </header>
-
-<main>
-
-  <nav class="spine" aria-label="Sections">
-    <ol>
-      <li><a href="#research"><span>research</span></a></li>
-      <li><a href="#experience"><span>experience</span></a></li>
-      <li><a href="#talks"><span>talks</span></a></li>
-      <li><a href="#recognition"><span>recognition</span></a></li>
-      <li><a href="#ask"><span>ask</span></a></li>
-      <li><a href="#contact"><span>contact</span></a></li>
-    </ol>
-    <p class="legend">scroll, or press 1&ndash;6</p>
-  </nav>
-
-  <!-- ============================================================ -->
-  <section id="research">
-    <h2><span class="n">01</span>Research</h2>
-
-    <p>AI evaluations produce scores. The harder question is what those scores allow us to claim. My work examines their reliability, what they measure, and whether they predict performance in a different setting. I draw on <span class="pop term" tabindex="0">psychometrics<span class="pop-body" role="note">The statistics of human testing, which asks whether a test is reliable, comparable, and measuring what it claims.</span></span>, statistical modelling and economics, with a growing interest in evaluations of interactive and tool-using systems.</p>
-
-    <ol class="qlist">
-      <li><span class="q-n">Q1</span>Can the score be trusted?</li>
-      <li><span class="q-n">Q2</span>What does the score measure?</li>
-      <li><span class="q-n">Q3</span>What does it predict outside the evaluation?</li>
-      <li><span class="q-n">Q4</span>When should a decision rely on it?</li>
-    </ol>
-
-    <p class="next"><span class="next-k">Next</span>I am developing a study of whether pre-deployment evaluations predict independently assessed task performance outside the original test conditions. Professional work is one possible setting. I am particularly interested in what changes when tools, interaction and human judgement become part of the system being evaluated.</p>
-
-    <h3 class="mini-h sub-h" id="selected">Selected work</h3>
-    <div class="pubs">
-      <article class="pub">
-        <div class="pub-top"><span class="status is-pending">under review</span><span class="layer">Q2 &middot; measure</span></div>
-        <h4 class="pub-title"><a class="ext" href="https://arxiv.org/abs/2608.29420">One Capability or Many?</a></h4>
-        <p>Do economically framed benchmarks measure a distinct capability? A structural test and a predictive test of the same frontier leaderboard give different answers.</p>
-        <p class="stat-row">
-          <span class="pop"><span class="stat-chip" tabindex="0"><b>421</b> model configurations</span><span class="pop-body" role="note">Hash-pinned frontier model configurations across a frozen battery of twelve benchmarks, four of them economically framed. Of these configurations, 103 carry all three sparsely scored economic benchmarks and 96 carry all twelve.</span></span>
-          <span class="pop"><span class="stat-chip" tabindex="0"><b>no</b> distinct economic factor</span><span class="pop-body" role="note">Under the pre-specified dimensionality rule, the economic benchmarks form no distinct factor. Under linear learners, a multi-factor representation of the other benchmarks still predicts held-out economic scores better than a mean-score index, and the advantage reverses for tree learners.</span></span>
-        </p>
-        <p class="pub-meta">preprint, arXiv v2 &middot; under review, ICLR 2027 &middot; pre-specified hypotheses, analysis plan deposited retrospectively<br><a class="ext" href="https://arxiv.org/abs/2608.29420">paper</a> &middot; <a class="ext" href="https://louisyzhu.github.io/frontier-ai-economic-validity/">project page</a> &middot; <a class="ext" href="https://github.com/louisyzhu/frontier-ai-economic-validity">code &amp; data</a> &middot; <a class="ext" href="https://doi.org/10.17605/OSF.IO/VD34J">analysis plan</a></p>
-      </article>
-
-      <article class="pub">
-        <div class="pub-top"><span class="status is-published">accepted</span><span class="layer">Q4 &middot; decide</span></div>
-        <h4 class="pub-title"><a class="ext" href="https://arxiv.org/abs/2608.29843">The Price of Intelligence</a></h4>
-        <p>Builds a quality-adjusted price index for AI inference on an IRT-estimated capability scale, and audits that scale before relying on it.</p>
-        <p class="stat-row">
-          <span class="pop"><span class="stat-chip" tabindex="0"><b>&minus;40%</b> a year at fixed capability</span><span class="pop-body" role="note">Annual change in posted prices per token at fixed capability, January 2025 to July 2026, with a 95% interval of &minus;10% to &minus;59%. Across three treatments of measurement error and two sets of anchor benchmarks, the estimates run from &minus;29% to &minus;59%. The data do not establish a fall per completed task.</span></span>
-          <span class="pop"><span class="stat-chip" tabindex="0"><b>&minus;7%</b> a year, matched-model</span><span class="pop-body" role="note">Annual change over the same months in an index that follows each model&rsquo;s own posted price. A new model joins that comparison only in its second priced month.</span></span>
-        </p>
-        <p class="pub-meta">accepted, NeurIPS 2026 EconML workshop &middot; journal version in preparation for the <em>Review of Income and Wealth</em> &middot; pre-registered validity audit<br><a class="ext" href="https://arxiv.org/abs/2608.29843">paper</a> &middot; <a class="ext" href="https://louisyzhu.github.io/price-of-intelligence/">project page</a> &middot; <a class="ext" href="https://doi.org/10.5281/zenodo.22177190">dataset</a> &middot; <a class="ext" href="https://huggingface.co/datasets/louisyzhu/price-of-intelligence">Hugging Face</a> &middot; <a class="ext" href="https://doi.org/10.17605/OSF.IO/5UQJ2">pre-registered audit</a></p>
-      </article>
-
-      <article class="pub">
-        <div class="pub-top"><span class="status is-published">accepted</span><span class="layer">Q4 &middot; decide</span></div>
-        <h4 class="pub-title"><a class="ext" href="https://doi.org/10.31235/osf.io/7bg8r_v2">A Score Should Travel With Its Repair History</a></h4>
-        <p>Argues from the lifecycle of MMLU that a benchmark score should travel with its repair history, meaning which errors were found, which were repaired, and which version a reported model was evaluated on.</p>
-        <p class="pub-meta">position paper &middot; accepted, NeurIPS 2026 workshop on AI for Meta-Science &middot; full version in preparation for the ICML 2027 Position Paper Track<br><a class="ext" href="https://doi.org/10.31235/osf.io/7bg8r_v2">SocArXiv preprint</a> &middot; <a class="ext" href="https://louisyzhu.github.io/score-repair-history/">project page</a></p>
-      </article>
-
-      <article class="pub">
-        <div class="pub-top"><span class="status is-pending">under review</span><span class="layer">Q4 &middot; decide</span></div>
-        <h4 class="pub-title"><a class="ext" href="https://arxiv.org/abs/2609.08789">Silent Revision</a></h4>
-        <p>A versioned, hash-pinned corpus of the safety frameworks published by twelve frontier AI developers, and a measure of how much of each revision the developer&rsquo;s own account discloses.</p>
-        <p class="stat-row">
-          <span class="pop"><span class="stat-chip" tabindex="0"><b>64%</b> silent revision</span><span class="pop-body" role="note">Share of material changes not identifiable from the developer&rsquo;s own account of the revision, under the strict criterion, with a 95% interval of 59% to 69%. Under the lenient criterion the share is 30%.</span></span>
-          <span class="pop"><span class="stat-chip" tabindex="0"><b>710</b> commitments</span><span class="pop-body" role="note">Commitment instances traced across twelve consecutive version pairs of the developers&rsquo; safety frameworks.</span></span>
-        </p>
-        <p class="pub-meta">preprint, arXiv 2609.08789 &middot; under review, ACM FAccT 2027<br><a class="ext" href="https://arxiv.org/abs/2609.08789">paper</a> &middot; <a class="ext" href="https://louisyzhu.github.io/frontier-safety-framework-corpus/">project page</a> &middot; <a class="ext" href="https://doi.org/10.5281/zenodo.22670700">corpus and code</a> &middot; <a class="ext" href="https://github.com/louisyzhu/frontier-safety-framework-corpus">GitHub</a></p>
-      </article>
-
-      <article class="pub">
-        <div class="pub-top"><span class="status is-pending">preprint</span><span class="layer">Q1 &middot; trust</span></div>
-        <h4 class="pub-title"><a class="ext" href="https://arxiv.org/abs/2609.29709">Three Ways Classical Test Theory Can Mislead About LLM Judges</a></h4>
-        <p>Examines when reliability statistics answer the wrong question in LLM-judge pipelines, with an empirical item bank and simulation studies.</p>
-        <p class="stat-row">
-          <span class="pop"><span class="stat-chip" tabindex="0"><b>3</b> statistics misindexed</span><span class="pop-body" role="note">KR-20, the dependability index and Livingston-Lewis classification accuracy, each answering a question the judge pipeline does not ask.</span></span>
-        </p>
-        <p class="pub-meta">preprint &middot; full version in preparation for NeurIPS 2027 Evaluations and Datasets<br><a class="ext" href="https://arxiv.org/abs/2609.29709">paper</a> &middot; <a class="ext" href="https://louisyzhu.github.io/llm-judge-reliability/">project page</a> &middot; <a class="ext" href="https://github.com/louisyzhu/llm-judge-reliability">code &amp; data</a></p>
-      </article>
-
-      <article class="pub">
-        <div class="pub-top"><span class="status is-published">workshop paper</span></div>
-        <h4 class="pub-title"><a class="ext" href="https://chi26workshop-human-agent-collaboration.hailab.io/assets/papers/36%20-%20From%20Advisor%20to%20Voting%20Teammate%20Institutional%20Authority%20and%20Information%20Structures%20of%20AI%20Agents%20in%20Bounded-Rational%20Human%20Groups.pdf">From Advisor to Voting Teammate</a></h4>
-        <p>Studies how an AI agent&rsquo;s institutional role and access to information affect group decisions, in an agent-based simulation.</p>
-        <p class="stat-row">
-          <span class="pop"><span class="stat-chip" tabindex="0"><b>1.1M</b> simulation runs</span><span class="pop-body" role="note">Runs of the agent-based model across authority structures and information conditions. A simulation, not a human-participant experiment.</span></span>
-        </p>
-        <p class="pub-meta">Tian, Zhang, Zhu and colleagues &middot; Workshop on Human-Agent Collaboration, CHI 2026<br><a class="ext" href="https://chi26workshop-human-agent-collaboration.hailab.io/assets/papers/36%20-%20From%20Advisor%20to%20Voting%20Teammate%20Institutional%20Authority%20and%20Information%20Structures%20of%20AI%20Agents%20in%20Bounded-Rational%20Human%20Groups.pdf">paper</a></p>
-      </article>
-    </div>
-
-    <h3 class="mini-h sub-h">Further work</h3>
-    <ul class="worklist">
-      <li>
-        <div class="wl-side"><span class="status is-pending">technical report</span><span class="layer">Q1 &middot; trust</span></div>
-        <div>
-          <h4 class="wl-title">L2-Bench, the Mandarin extension</h4>
-          <p class="wl-desc">A measurement audit that treats the benchmark itself as the object under test. A generalisability study decomposed score variance into task and run components, a decision study set the task count needed to separate models by a given margin, and an error analysis traced 72 of 95 failed criteria to rubric layers inherited from English.</p>
-          <p class="wl-meta">Oxford University Press &middot; first author &middot; ICC 0.48 to 0.60 &middot; minimum detectable effect of 10.5 points at 12 tasks and 5 points at 54 &middot; judge test-retest agreement 89.8%, &kappa; = 0.74</p>
-        </div>
-      </li>
-      <li>
-        <div class="wl-side"><span class="status is-pending">in preparation</span></div>
-        <div>
-          <h4 class="wl-title"><a class="ext" href="https://evalevalai.com">The Science of Evaluation</a></h4>
-          <p class="wl-desc">A collaborative account of open problems in AI evaluation from the EvalEval Coalition, with Hugging Face, Edinburgh and EleutherAI. I contribute the treatment of validity and the evidence needed to support evaluation claims.</p>
-          <p class="wl-meta">core contributor &middot; in preparation for TMLR</p>
-        </div>
-      </li>
-      <li>
-        <div class="wl-side"><span class="status is-pending">in preparation</span><span class="layer">Q1 &middot; trust</span></div>
-        <div>
-          <h4 class="wl-title"><a class="ext" href="https://drive.google.com/file/d/16Pul0tHNa0pGW-a8w9Y53BetsqL0BqaO/view">The Unassembled Validity Argument</a></h4>
-          <p class="wl-desc">Six years of MMLU, in which harness-dependent instability propagates into the leaderboards and capability claims built on the score, not just the score itself. The repair-history position paper derives from it.</p>
-          <p class="wl-meta">BSc dissertation, a documentary study &middot; STS Best Dissertation Prize &middot; invited to present at the UCL Centre for Responsible Innovation &middot; manuscript in preparation</p>
-        </div>
-      </li>
-      <li>
-        <div class="wl-side"><span class="status is-published">conference paper</span><span class="layer">Q4 &middot; decide</span></div>
-        <div>
-          <h4 class="wl-title"><a class="ext" href="https://doi.org/10.2139/ssrn.5736722">Mandatory AI-Risk Disclosure as a Signalling Device</a></h4>
-          <p class="wl-desc">If firms must disclose AI risk, disclosure becomes a signal, and audits, costs and penalties become a game, under the EU AI Act and the SEC&rsquo;s proposed rules.</p>
-          <p class="wl-meta">Explore Econ 2025, UCL &middot; shortlisted and presented &middot; <a class="ext" href="https://doi.org/10.2139/ssrn.5736722">paper</a> &middot; <a class="ext" href="https://www.ucl.ac.uk/social-historical-sciences/explore-econ-shortlisted-submissions-2025">conference listing</a></p>
-        </div>
-      </li>
-      <li>
-        <div class="wl-side"><span class="status is-published">released</span></div>
-        <div>
-          <h4 class="wl-title"><a class="ext" href="https://github.com/louisyzhu/benchprobe">benchprobe</a></h4>
-          <p class="wl-desc">A Python psychometrics library for AI benchmark scores, covering reliability, factor structure, predictive validity and item-response scaling on any model &times; benchmark matrix. Every estimator is validated by reproducing the published numbers of three studies from hash-pinned data, and building it surfaced three corrections to my own published archives, all documented.</p>
-          <p class="wl-meta">v0.1.0, MIT &middot; 44 acceptance tests, a per-number reproducibility ledger and an independent cross-family review &middot; <a class="ext" href="https://github.com/louisyzhu/benchprobe">repository</a> &middot; <a class="ext" href="https://doi.org/10.5281/zenodo.22705351">DOI</a></p>
-        </div>
-      </li>
-      <li>
-        <div class="wl-side"><span class="status is-pending">in development</span></div>
-        <div>
-          <h4 class="wl-title"><a class="ext" href="https://relit.ink/">Relit</a></h4>
-          <p class="wl-desc">The group&rsquo;s LLM pipeline that checks economics manuscripts against the literature they cite. I audit its evaluation and data layers through code review and data-source analysis, reported as issues and commits to the group&rsquo;s codebase.</p>
-          <p class="wl-meta">research assistant to Prof Elliott Ash &middot; Center for Law &amp; Economics, ETH Zurich &middot; <a class="ext" href="https://relit.ink/">relit.ink</a></p>
-        </div>
-      </li>
-    </ul>
-
-    <h3 class="mini-h sub-h">Other research <span class="sub-h-note">outside the evaluation programme</span></h3>
-    <ul class="worklist">
-      <li>
-        <div class="wl-side"><span class="status is-published">published</span></div>
-        <div>
-          <h4 class="wl-title"><a class="ext" href="https://doi.org/10.14324/111.444.2755-0877.2257">Neural Evidence and Behavioural Welfare Economics</a></h4>
-          <p class="wl-desc">When can neuroeconomics inform policy? A critical framework for when neural evidence should count in behavioural welfare economics, and when it should not.</p>
-          <p class="wl-meta"><a class="ext" href="https://student-journals.ucl.ac.uk/UJE/">UCL Journal of Economics</a> 5(1), 2026 &middot; <a class="ext" href="https://doi.org/10.14324/111.444.2755-0877.2257">article</a> &middot; <a class="ext" href="https://doi.org/10.48550/arXiv.2511.19548">earlier version</a></p>
-        </div>
-      </li>
-      <li>
-        <div class="wl-side"><span class="status is-pending">under review</span></div>
-        <div>
-          <h4 class="wl-title"><a class="ext" href="https://doi.org/10.2139/ssrn.7544498">Who Makes the Future of Work?</a></h4>
-          <p class="wl-desc">Measurement, hidden labour and the evidence base behind claims about artificial intelligence and work, asking who gets counted and who does not. A review article built from a systematic review of 81 sources.</p>
-          <p class="wl-meta">with Joanna Octavia, UCL &middot; under review, <em>International Labour Review</em> &middot; funded by the UCL MAPS Summer Research Internship scheme &middot; <a class="ext" href="https://doi.org/10.2139/ssrn.7544498">SSRN preprint</a></p>
-        </div>
-      </li>
-      <li>
-        <div class="wl-side"><span class="status is-pending">working paper</span></div>
-        <div>
-          <h4 class="wl-title"><a class="ext" href="https://doi.org/10.2139/ssrn.5736503">Automation Exposure and the UK Labour Market</a></h4>
-          <p class="wl-desc">Employment, pay and the wage floor, 2014&ndash;2020. How real wages evolved in occupations scored as high automation risk, in a descriptive occupation-year panel of ONS risk scores and ASHE occupation-level wages with two-way fixed effects.</p>
-          <p class="wl-meta">SSRN working paper, v2 &middot; <a class="ext" href="https://doi.org/10.2139/ssrn.5736503">paper</a> &middot; <a class="ext" href="https://github.com/louisyzhu/ai-risk-uk-wage-panel">code</a></p>
-        </div>
-      </li>
-    </ul>
-
-    <p class="also">Earlier and dormant work &middot; adversarial CAPTCHAs that humans pass and AI agents fail, with UCL&nbsp;Computer&nbsp;Science and Holistic&nbsp;AI &middot; a study of cognitive load, XAI and trust in human-AI teams with UCL&nbsp;Computer&nbsp;Science, study design complete</p>
-  </section>
-
-  <!-- ============================================================ -->
-  <section id="experience">
-    <h2><span class="n">02</span>Experience</h2>
-
-    <div class="orgs" aria-label="Institutions">
-      <a href="https://www.oii.ox.ac.uk/" aria-label="Oxford Internet Institute"><img src="img/oxford.svg" alt="University of Oxford" class="org org-tall"></a>
-      <a href="https://www.ucl.ac.uk/" aria-label="UCL"><img src="img/ucl.svg" alt="UCL" class="org"></a>
-      <a href="https://www.lse.ac.uk/statistics" aria-label="LSE Department of Statistics"><img src="img/lse.svg" alt="LSE" class="org org-tall"></a>
-      <a href="https://lawecon.ethz.ch/group/professors/ash.html" aria-label="ETH Zurich, Center for Law and Economics"><img src="img/eth.svg" alt="ETH Zurich" class="org"></a>
-      <a href="https://corp.oup.com/" aria-label="Oxford University Press"><img src="img/oup.svg" alt="Oxford University Press" class="org"></a>
-      <a href="https://micromasters.mit.edu/ds/" aria-label="MITx MicroMasters in Statistics and Data Science"><img src="img/mit.svg" alt="MIT" class="org"></a>
-      <a href="https://www.holisticai.com/" aria-label="Holistic AI"><img src="img/holisticai.svg" alt="Holistic AI" class="org"></a>
-      <a href="https://evalevalai.com/" aria-label="EvalEval Coalition"><img src="img/hf.svg" alt="Hugging Face" class="org org-tall"></a>
-    </div>
-
-    <div class="xp-list">
-      <div class="xp">
-        <span class="xp-when">Dec 2026&ndash;</span>
-        <div class="xp-body">
-          <p class="xp-role">AI Evaluation Research Intern, L2-Bench &middot; Oxford University Press</p>
-          <p class="xp-desc">Built the first Mandarin Chinese extension of L2-Bench, OUP&rsquo;s 1,000-task LLM benchmark for second-language education, and led its evaluation and measurement workstream in a team of three. Engineered a multi-provider eval harness (Amazon Bedrock, Fireworks, Gemini) with rubric-based LLM-as-a-judge grading, automatic truncation recovery and full verdict logging. First author of the 26-page technical report presented to the L2-Bench research team</p>
-        </div>
-      </div>
-      <div class="xp">
-        <span class="xp-when">2026&ndash;</span>
-        <div class="xp-body">
-          <p class="xp-role">Research Project, Benchmark Measurement &middot; LSE Department of Statistics</p>
-          <p class="xp-desc">Asked what a frontier leaderboard measures. Built the analysis end to end in Python, from a hash-pinned snapshot of 421 model configurations across twelve benchmarks through release-date-adjusted factor analysis to leave-one-benchmark-out prediction under nested cross-validation, and extended it into the sole-authored <em>One Capability</em> manuscript, now under review at ICLR 2027. Mentors Dr Marcos Barreto and Dr Thomas Robinson</p>
-        </div>
-      </div>
-      <div class="xp">
-        <span class="xp-when">2026&ndash;</span>
-        <div class="xp-body">
-          <p class="xp-role">Research Assistant to Prof Elliott Ash &middot; Center for Law &amp; Economics, ETH Zurich</p>
-          <p class="xp-desc">Working on LLM tools that audit citations in economics research. I audit the evaluation and data layers of <a href="https://relit.ink/">Relit</a>, the group&rsquo;s LLM pipeline that checks economics manuscripts against the literature they cite, through code review and data-source analysis reported as issues and commits to the group&rsquo;s codebase</p>
-        </div>
-      </div>
-      <div class="xp">
-        <span class="xp-when">2026&ndash;</span>
-        <div class="xp-body">
-          <p class="xp-role">Core Contributor &middot; EvalEval Coalition</p>
-          <p class="xp-desc">Contributing the treatment of validity and evidentiary standards to the <em>Science of Evaluation</em> paper, with Hugging Face, Edinburgh and EleutherAI, and a source-to-claim verification workflow for the draft. Also contributing to Every Agent Ever, the coalition&rsquo;s reporting schema for agent evaluation runs</p>
-        </div>
-      </div>
-      <div class="xp">
-        <span class="xp-when">2025&ndash;26</span>
-        <div class="xp-body">
-          <p class="xp-role">Researcher, Human-Agent Collaboration &middot; UCL Computer Science</p>
-          <p class="xp-desc">Co-developed a 1.1-million-run agent-based simulation of how institutional authority and information structures affect group decisions involving AI agents, with Prof Maarten Speekenbrink; the <em>From Advisor to Voting Teammate</em> workshop paper at CHI 2026</p>
-        </div>
-      </div>
-      <div class="xp">
-        <span class="xp-when">2025&ndash;26</span>
-        <div class="xp-body">
-          <p class="xp-role">AI Researcher, Adversarial Robustness of LLM and VLM Agents &middot; UCL Computer Science and Holistic AI</p>
-          <p class="xp-desc">Built Python pipelines to generate adversarial visual inputs, automate agent interactions and evaluate behaviour across visual encoders, LLM policies and safety filters; designed robustness metrics and ablation studies for attack success, safety bypasses and cross-model transfer</p>
-        </div>
-      </div>
-      <div class="xp">
-        <span class="xp-when">2026</span>
-        <div class="xp-body">
-          <p class="xp-role">Summer Research Intern &amp; Departmental Associate, AI and the Future of Work &middot; UCL Science &amp; Technology Studies</p>
-          <p class="xp-desc">Led the design of a new UCL module (2026/27) on AI, automation, platform labour and the future of work, a 280-hour funded UCL MAPS commission. Built its evidence base end to end, a systematic review of 81 sources coded into a structured field map, now the basis of a review article with Dr Joanna Octavia under review at the <em>International Labour Review</em>. May to September 2026</p>
-        </div>
-      </div>
-      <div class="xp">
-        <span class="xp-when">2025</span>
-        <div class="xp-body">
-          <p class="xp-role">Researcher, Automation Risk and Wage Dynamics &middot; UCL Department of Economics</p>
-          <p class="xp-desc">Built an occupation-year panel linking ONS automation-risk scores to occupation-level ASHE wage data and estimated, with two-way fixed effects in Stata and Python, how real wages evolved in occupations scored as high automation risk. Supervised by Prof Roland Kappe</p>
-        </div>
-      </div>
-      <div class="xp">
-        <span class="xp-when">2025</span>
-        <div class="xp-body">
-          <p class="xp-role">Research Contributor &middot; Institute of Economic Affairs</p>
-          <p class="xp-desc">UK graduate premium from GLMS and LEO administrative data, building CPIH-deflated earnings series and separating raw from composition-adjusted premia, with Julian Jessop</p>
-        </div>
-      </div>
-      <div class="xp">
-        <span class="xp-when">2026</span>
-        <div class="xp-body">
-          <p class="xp-role">Teaching Assistant &amp; Course Developer &middot; UCL STS</p>
-          <p class="xp-desc">Responsible Innovation in Practice and Governance of Emerging Technologies</p>
-        </div>
-      </div>
-      <div class="xp">
-        <span class="xp-when">2025</span>
-        <div class="xp-body">
-          <p class="xp-role">Research Contributor &middot; UCL Institute for Global Prosperity</p>
-          <p class="xp-desc">AI &amp; Youth, with Honorary Professor Noreena Hertz</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============================================================ -->
-  <section id="talks">
-    <h2><span class="n">03</span>Talks &amp; community</h2>
-
-    <div class="cols-2">
-      <div>
-        <h3 class="mini-h">Talks &amp; presentations</h3>
-        <ul class="plain-list">
-          <li>Leverhulme CFI lab meeting, Cambridge (J. Hern&aacute;ndez-Orallo, L. Pacchiardi) &middot; invited talk on <em>One Capability or Many?</em> &middot; 29 October 2026</li>
-          <li>Workshop on Human-Agent Collaboration, CHI 2026 &middot; paper presentation</li>
-          <li>UCL Centre for Responsible Innovation &middot; invited to present the MMLU validity work</li>
-          <li>Explore Econ 2025, UCL &middot; mandatory AI risk disclosure as a regulatory mechanism</li>
-        </ul>
-      </div>
-      <div>
-        <h3 class="mini-h">Roles &amp; service</h3>
-        <ul class="plain-list">
-          <li>Invited Reviewer, ACM FAccT 2027</li>
-          <li>Invited Reviewer, NeurIPS 2026 Trust-AI-Eval (TAE), EconML and JUDGe workshops</li>
-          <li>Elected MSc Student Representative, Oxford Internet Institute &middot; 2026&ndash;27</li>
-          <li>Fellow, Thinking About Thinking &middot; 2026&ndash;27</li>
-          <li>Director of Engagement, AI for Good Oxford &middot; Sponsorship Lead, Oxford Artificial Intelligence Society</li>
-          <li>President, UCL Political Science &amp; Economy Society &middot; Chairman, UCL Investment Society &middot; 2023&ndash;26</li>
-        </ul>
-      </div>
-  </section>
-
-  <!-- ============================================================ -->
-  <section id="recognition">
-    <h2><span class="n">04</span>Recognition</h2>
-
-    <ul class="plain-list award-list">
-      <li><svg class="icon"><use href="#i-award"/></svg><span><strong>Peter Medawar Prize</strong>, UCL Science &amp; Technology Studies, top-ranked graduate across the three-year BSc &middot; 2026</span></li>
-      <li><svg class="icon"><use href="#i-award"/></svg><span><strong>Dean&rsquo;s List</strong>, UCL Faculty of Mathematical and Physical Sciences, commending the top 5% of graduating students &middot; 2026</span></li>
-      <li><svg class="icon"><use href="#i-award"/></svg><span><strong>STS Best Dissertation Prize</strong>, UCL Science &amp; Technology Studies &middot; 2026</span></li>
-      <li><svg class="icon"><use href="#i-award"/></svg><span><strong>First in cohort</strong>, UCL STS, first-class honours &middot; 2026</span></li>
-      <li><svg class="icon"><use href="#i-award"/></svg><span><strong>University of London Award for Academic Achievement</strong>, one of the best performers on the BSc Economics and Finance in the 2026 examinations &middot; 2026</span></li>
-      <li><svg class="icon"><use href="#i-award"/></svg><span><strong>Highest mark of all candidates</strong>, Principles of Asset Pricing and Principles of Corporate Finance, University of London &middot; 2026</span></li>
-      <li><svg class="icon"><use href="#i-award"/></svg><span><strong>Joan Beauchamp Proctor Prize</strong>, UCL Science &amp; Technology Studies, top Year 2 performance &middot; 2025</span></li>
-    </ul>
-  </section>
-
-  <!-- ============================================================ -->
-  <section id="ask">
-    <h2><span class="n">05</span>Ask me anything</h2>
-
-    <div class="chat">
-      <div class="chat-head">
-        <div>
-          <strong>Ask Louis</strong>
-        </div>
-        <span class="chat-state"><i></i>ready</span>
-      </div>
-      <div class="chat-log" id="chat-log" aria-live="polite"></div>
-      <div class="chat-chips" id="chat-chips">
-        <button type="button">What does Louis research?</button>
-        <button type="button">Where has he worked?</button>
-        <button type="button">What has he published?</button>
-        <button type="button">What is the landscape at the top?</button>
-      </div>
-      <form class="chat-bar" id="chat-form">
-        <input id="chat-in" type="text" placeholder="Ask about Louis&hellip;" autocomplete="off" aria-label="Ask a question about Louis">
-        <button class="email-card" type="submit">Ask</button>
-      </form>
-    </div>
-  </section>
-
-  <!-- ============================================================ -->
-  <section id="contact">
-    <h2><span class="n">06</span>Contact</h2>
-
-    <p>For research, collaboration, or data and code requests.</p>
-
-    <p class="email"><a class="email-card" href="mailto:louis.zhu@oii.ox.ac.uk"><svg class="icon"><use href="#i-mail"/></svg>Email me</a>
-    <a class="email-card" href="https://www.linkedin.com/in/yiven-z">LinkedIn</a></p>
-  </section>
-
+<main id="main">
+<section class="hero">
+<img src="assets/louis.jpg" width="640" height="800" alt="Louis by the sea, smiling">
+<div class="hi">
+<h1>Hi, I&rsquo;m Louis.</h1>
+<p>AI models sit a lot of exams these days, and the scores help decide what gets deployed, what it costs and how it&rsquo;s regulated. I study whether those scores deserve that much trust. (The proper name is measurement validity. It&rsquo;s more fun than it sounds.)</p>
+<p>I look at everything behind a score, like how the tasks are written, what tools an agent gets and who does the marking (often another AI). Psychometrics has spent a century testing people, so I borrow a lot from it. What I&rsquo;d love to know next is whether a good score predicts good work where mistakes matter, like healthcare.</p>
+<p>I&rsquo;m an MSc student at the <a href="https://www.oii.ox.ac.uk/people/profiles/louis-yiven-zhu/">Oxford Internet Institute</a>. I also build benchmarks with the Oxford Computational Political Science Group and Oxford University Press, audit an AI that checks economists&rsquo; citations with <a href="https://lawecon.ethz.ch/group/professors/ash.html">Elliott Ash</a> at ETH Zurich, and work on the science of evaluation with <a href="https://evalevalai.com/">EvalEval</a>.</p>
+<p>Away from my laptop it&rsquo;s ice hockey, ski racing and the piano (I compose a little). There&rsquo;s a tune hidden <a href="#hello">at the bottom of this page</a>.</p>
+</div>
+<p class="icons"><a href="https://scholar.google.com/citations?user=XCeO1nIAAAAJ&amp;hl=en" title="Google Scholar" aria-label="Google Scholar"><svg class="i" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5.242 13.769L0 9.5 12 0l12 9.5-5.242 4.269C17.548 11.249 14.978 9.5 12 9.5c-2.977 0-5.548 1.748-6.758 4.269zM12 10a7 7 0 1 0 0 14 7 7 0 0 0 0-14z"/></svg></a><a href="https://github.com/louisyzhu" title="GitHub" aria-label="GitHub"><svg class="i" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></a><a href="https://www.linkedin.com/in/yiven-z" title="LinkedIn" aria-label="LinkedIn"><svg class="i" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></a><a href="https://orcid.org/0009-0001-5579-0340" title="ORCID" aria-label="ORCID"><svg class="i" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.372 0 0 5.372 0 12s5.372 12 12 12 12-5.372 12-12S18.628 0 12 0zM7.369 4.378c.525 0 .947.431.947.947s-.422.947-.947.947a.95.95 0 0 1-.947-.947c0-.525.422-.947.947-.947zm-.722 3.038h1.444v10.041H6.647V7.416zm3.562 0h3.9c3.712 0 5.344 2.653 5.344 5.025 0 2.578-2.016 5.025-5.325 5.025h-3.919V7.416zm1.444 1.303v7.444h2.297c3.272 0 4.022-2.484 4.022-3.722 0-2.016-1.284-3.722-4.097-3.722h-2.222z"/></svg></a><a href="https://huggingface.co/louisyzhu" title="Hugging Face" aria-label="Hugging Face"><svg class="i" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M1.4446 11.5059c0 1.1021.1673 2.1585.4847 3.1563-.0378-.0028-.0691-.0058-.1058-.0058-.4209 0-.8015.16-1.0704.4512-.3454.3737-.4984.8335-.4316 1.293a1.576 1.576 0 0 0 .2148.5978c-.2319.1864-.4018.4456-.4844.7578-.0646.2448-.131.7543.2149 1.2794a1.4552 1.4552 0 0 0-.0625.1055c-.208.3923-.2207.8372-.0371 1.25.2783.6258.9696 1.1175 2.3126 1.6467.8356.3292 1.5988.5411 1.6056.543 1.1046.2847 2.104.4277 2.969.4277 1.4173 0 2.4754-.3849 3.1525-1.1446 1.538.2651 2.791.1403 3.592.006.6773.7555 1.7332 1.1387 3.1467 1.1387.8649 0 1.8643-.143 2.969-.4278.0068-.0019.77-.2138 1.6056-.543 1.343-.5292 2.0343-1.0208 2.3126-1.6466.1836-.4129.171-.8577-.037-1.25a1.4685 1.4685 0 0 0-.0626-.1056c.346-.525.2795-1.0346.2149-1.2793-.0826-.3122-.2525-.5714-.4844-.7579.11-.1816.1831-.3788.2148-.5977.0669-.4595-.0862-.9193-.4316-1.293-.2688-.2913-.6495-.4513-1.0704-.4513-.0209 0-.0376.0008-.0588.0018.3162-.9966.4846-2.0518.4846-3.1523 0-5.807-4.7362-10.5144-10.5789-10.5144-5.8426 0-10.5788 4.7073-10.5788 10.5144Zm10.5788-9.4831c5.2727 0 9.5476 4.246 9.5476 9.483a9.4201 9.4201 0 0 1-.2696 2.2365c-.0039-.0047-.0079-.011-.0117-.0156-.274-.3255-.6679-.5059-1.1075-.5059-.352 0-.714.1155-1.0763.3438-.2403.1517-.5058.422-.7793.7598-.2534-.3492-.608-.5832-1.0137-.6465a1.5174 1.5174 0 0 0-.2344-.0176c-.9263 0-1.4828.7993-1.6935 1.5177-.1046.2426-.6065 1.3482-1.3614 2.0978-1.1681 1.1601-1.4458 2.3534-.8396 3.6382-.843.1029-1.5836.0927-2.365-.006.5906-1.212.3626-2.4388-.8426-3.6322-.755-.7496-1.2568-1.8552-1.3614-2.0978-.2107-.7184-.7673-1.5177-1.6935-1.5177-.078 0-.1568.0054-.2344.0176-.4057.0633-.7604.2973-1.0137.6465-.2735-.3379-.539-.6081-.7794-.7598-.3622-.2283-.7243-.3438-1.0762-.3438-.4266 0-.8094.171-1.0821.4786a9.4208 9.4208 0 0 1-.2598-2.1936c0-5.237 4.2749-9.483 9.5475-9.483zM8.6443 7.0036c-.4838.0043-.9503.2667-1.1934.7227-.3536.6633-.1006 1.4873.5645 1.84.351.1862.4883-.5261.836-.6485.3107-.1095.841.399 1.0078.086.3536-.6634.1025-1.4874-.5625-1.84a1.3659 1.3659 0 0 0-.6524-.1602Zm6.8403 0c-.2199-.002-.4426.05-.6504.1602-.665.3526-.9181 1.1766-.5645 1.84.1669.313.6971-.1955 1.0079-.086.3476.1224.4867.8347.838.6485.6649-.3527.916-1.1767.5624-1.84-.243-.456-.7096-.7184-1.1934-.7227Zm-9.7565 1.418a.8768.8768 0 0 0-.877.877c0 .4846.3925.877.877.877a.8768.8768 0 0 0 .877-.877.8768.8768 0 0 0-.877-.877zm12.6434 0c-.4845 0-.879.3925-.879.877 0 .4846.3945.877.879.877a.8768.8768 0 0 0 .877-.877.8768.8768 0 0 0-.877-.877zM8.7927 11.459c-.179-.003-.2793.1107-.2793.416 0 .8097.3874 2.125 1.4279 2.924.207-.7123 1.3453-1.2832 1.5079-1.2012.2315.1167.2191.4417.6074.7266.3884-.285.374-.6098.6056-.7266.1627-.082 1.3009.4889 1.5079 1.2012 1.0404-.799 1.4278-2.1144 1.4278-2.924 0-1.2212-1.583.6402-3.5413.6485-1.4686-.0061-2.7266-1.0558-3.2639-1.0645zM4.312 14.4768c.5792.365 1.6964 2.2751 2.1056 3.0177.1371.2488.371.3536.582.3536.4188 0 .7465-.4138.0391-.9395-1.0636-.791-.6914-2.0846-.1836-2.1642a.4302.4302 0 0 1 .0664-.004c.4616 0 .666.7892.666.7892s.5959 1.4898 1.6213 2.508c.942.9356 1.062 1.703.4961 2.6661-.0164-.004-.0159.0236-.1484.2149-.1853.2673-.4322.4688-.7188.6152-.5062.2269-1.1397.2696-1.7833.2696-1.037 0-2.1017-.1824-2.6975-.336-.0293-.0075-3.6505-.9567-3.1916-1.8224.0771-.1454.2033-.2031.3633-.2031.6463 0 1.823.9551 2.3283.9551.113 0 .196-.0865.2285-.2031.2249-.8045-3.2787-1.0522-2.9846-2.1642.0519-.1967.193-.2757.3907-.2754.854 0 2.7704 1.4923 3.172 1.4923.0307 0 .0525-.0085.0645-.0274.2012-.3227.1096-.5865-1.3087-1.4395-1.4182-.8533-2.4315-1.329-1.8653-1.9416.0651-.0707.1574-.1015.2695-.1015.8611.0002 2.8948 1.84 2.8948 1.84s.5487.5683.8809.5683c.0762 0 .1416-.0315.1855-.1054.2355-.3946-2.1858-2.2183-2.3224-2.971-.0926-.51.0641-.7676.3555-.7676-.0006.008.1701-.0285.4942.1759zm16.2257.5918c-.1366.7526-2.5579 2.5764-2.3224 2.9709.044.074.1092.1055.1855.1055.3321 0 .881-.5684.881-.5684s2.0336-1.8397 2.8947-1.84c.1121 0 .2044.0308.2695.1016.5662.6125-.447 1.0882-1.8653 1.9415-1.4183.853-1.51 1.1168-1.3087 1.4396.012.0188.0337.0273.0644.0273.4016 0 2.3181-1.4923 3.1721-1.4923.1977-.0002.3388.0787.3907.2754.294 1.112-3.2095 1.3597-2.9846 2.1642.0325.1166.1156.2032.2285.2032.5054 0 1.682-.9552 2.3283-.9552.16 0 .2862.0577.3633.2032.459.8656-3.1623 1.8149-3.1916 1.8224-.5958.1535-1.6605.336-2.6975.336-.6351 0-1.261-.0409-1.7638-.2599-.2949-.1472-.5488-.3516-.7383-.625-.0411-.0682-.1026-.1476-.1426-.205-.5726-.9679-.455-1.7371.4903-2.676 1.0254-1.0182 1.6212-2.508 1.6212-2.508s.2044-.7891.666-.7891a.4318.4318 0 0 1 .0665.0039c.5078.0796.88 1.3732-.1836 2.1642-.7074.5257-.3797.9395.039.9395.211 0 .445-.1047.5821-.3535.4092-.7426 1.5264-2.6527 2.1056-3.0178.5588-.3524.99-.1816.8497.5918z"/></svg></a></p>
+</section>
+<section class="ask" aria-label="A quick question">
+<p><b>Quick question.</b> An AI scores 88.6% on a famous exam. What do you know about it now?</p>
+<div class="opts"><button class="btn" type="button" aria-pressed="false">It&rsquo;s clever</button><button class="btn" type="button" aria-pressed="false">It&rsquo;s good at that exam</button><button class="btn" type="button" aria-pressed="false">Not much yet</button></div>
+<div class="reply" aria-live="polite"><div></div></div>
+<template data-r><div class="says"><p>Maybe! That&rsquo;s Llama 3.1 405B on MMLU, where it came first of seven models in one report. On a corrected version of the exam it came fourth. (The prompts changed too, so the corrections may not explain all of it.) <a href="papers/repair-history/">Why a score needs its repair history</a>.</p><video data-f="assets/pictures/repair" data-p=".png" width="232" height="158" muted loop playsinline role="img" aria-label="Seven models change places between a test and its corrected version."></video></div></template><template data-r><div class="says"><p>That&rsquo;s the careful answer. My next question is who marked it. On plenty of newer tests the marker is another AI, and three of the usual statistics won&rsquo;t tell you how good that marker is. <a href="papers/llm-judges/">Meet the markers</a>.</p><video data-f="assets/pictures/judges" data-p=".png" width="232" height="158" muted loop playsinline role="img" aria-label="Verdicts on twelve answers slide into rows and become points."></video></div></template><template data-r><div class="says"><p>We&rsquo;d get along. The gap between a score and what people claim from it is pretty much what I work on. <a href="papers/one-capability/">Start with this one</a>.</p><video data-f="assets/pictures/onecap" data-p=".png" width="232" height="158" muted loop playsinline role="img" aria-label="A table of 96 AI models by twelve benchmarks. The four economic ones are hidden in turn."></video></div></template>
+</section>
+<section>
+<h2>What I&rsquo;ve found so far</h2>
+<p class="q"><span class="mouse">Point at a paper and it moves. Click it for the whole story.</span><span class="touch">They move as you scroll. Tap one for the whole story.</span></p>
+<div class="papers">
+<article class="paper">
+<video data-f="assets/pictures/onecap" data-p=".png" width="232" height="158" muted playsinline preload="none" role="img" aria-label="A table of 96 AI models by twelve benchmarks. The four economic ones are hidden in turn."></video>
+<div>
+<h3><a href="papers/one-capability/">One Capability or Many?</a></h3>
+<p>Some AI benchmarks say they test work that people get paid for. I put four of them next to eight ordinary ones and they don&rsquo;t form a group of their own. One average score still misses something about them (with linear models, anyway), so the answer depends on which test of validity you run.</p>
+<p class="q">arXiv, 2026. Under review.</p>
+<p class="go"><a href="https://arxiv.org/abs/2608.29420"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z" /> <path d="M14 2v5a1 1 0 0 0 1 1h5" /> <path d="M10 9H8" /> <path d="M16 13H8" /> <path d="M16 17H8" /></svg>arXiv</a><a href="https://github.com/louisyzhu/frontier-ai-economic-validity"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m18 16 4-4-4-4" /> <path d="m6 8-4 4 4 4" /> <path d="m14.5 4-5 16" /></svg>Code and data</a></p>
+</div>
+</article>
+<article class="paper">
+<video data-f="assets/pictures/price" data-p=".png" width="232" height="158" muted playsinline preload="none" role="img" aria-label="Two price indices. The one at fixed capability falls to less than half."></video>
+<div>
+<h3><a href="papers/price-of-intelligence/">The Price of Intelligence</a></h3>
+<p>AI is getting cheaper, but how fast? Follow each model&rsquo;s own price tag and it&rsquo;s about 7% a year. Hold capability fixed and it&rsquo;s about 40% (95% interval 10% to 59%, January 2025 to July 2026).</p>
+<p class="q">NeurIPS 2026 workshop, Economics for Machine Learning</p>
+<p class="go"><a href="https://arxiv.org/abs/2608.29843"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z" /> <path d="M14 2v5a1 1 0 0 0 1 1h5" /> <path d="M10 9H8" /> <path d="M16 13H8" /> <path d="M16 17H8" /></svg>arXiv</a><a href="https://doi.org/10.5281/zenodo.22177190"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5" rx="9" ry="3" /> <path d="M3 5v14a9 3 0 0 0 18 0V5" /> <path d="M3 12a9 3 0 0 0 18 0" /></svg>Data</a><a href="https://huggingface.co/datasets/louisyzhu/price-of-intelligence"><svg class="i" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M1.4446 11.5059c0 1.1021.1673 2.1585.4847 3.1563-.0378-.0028-.0691-.0058-.1058-.0058-.4209 0-.8015.16-1.0704.4512-.3454.3737-.4984.8335-.4316 1.293a1.576 1.576 0 0 0 .2148.5978c-.2319.1864-.4018.4456-.4844.7578-.0646.2448-.131.7543.2149 1.2794a1.4552 1.4552 0 0 0-.0625.1055c-.208.3923-.2207.8372-.0371 1.25.2783.6258.9696 1.1175 2.3126 1.6467.8356.3292 1.5988.5411 1.6056.543 1.1046.2847 2.104.4277 2.969.4277 1.4173 0 2.4754-.3849 3.1525-1.1446 1.538.2651 2.791.1403 3.592.006.6773.7555 1.7332 1.1387 3.1467 1.1387.8649 0 1.8643-.143 2.969-.4278.0068-.0019.77-.2138 1.6056-.543 1.343-.5292 2.0343-1.0208 2.3126-1.6466.1836-.4129.171-.8577-.037-1.25a1.4685 1.4685 0 0 0-.0626-.1056c.346-.525.2795-1.0346.2149-1.2793-.0826-.3122-.2525-.5714-.4844-.7579.11-.1816.1831-.3788.2148-.5977.0669-.4595-.0862-.9193-.4316-1.293-.2688-.2913-.6495-.4513-1.0704-.4513-.0209 0-.0376.0008-.0588.0018.3162-.9966.4846-2.0518.4846-3.1523 0-5.807-4.7362-10.5144-10.5789-10.5144-5.8426 0-10.5788 4.7073-10.5788 10.5144Zm10.5788-9.4831c5.2727 0 9.5476 4.246 9.5476 9.483a9.4201 9.4201 0 0 1-.2696 2.2365c-.0039-.0047-.0079-.011-.0117-.0156-.274-.3255-.6679-.5059-1.1075-.5059-.352 0-.714.1155-1.0763.3438-.2403.1517-.5058.422-.7793.7598-.2534-.3492-.608-.5832-1.0137-.6465a1.5174 1.5174 0 0 0-.2344-.0176c-.9263 0-1.4828.7993-1.6935 1.5177-.1046.2426-.6065 1.3482-1.3614 2.0978-1.1681 1.1601-1.4458 2.3534-.8396 3.6382-.843.1029-1.5836.0927-2.365-.006.5906-1.212.3626-2.4388-.8426-3.6322-.755-.7496-1.2568-1.8552-1.3614-2.0978-.2107-.7184-.7673-1.5177-1.6935-1.5177-.078 0-.1568.0054-.2344.0176-.4057.0633-.7604.2973-1.0137.6465-.2735-.3379-.539-.6081-.7794-.7598-.3622-.2283-.7243-.3438-1.0762-.3438-.4266 0-.8094.171-1.0821.4786a9.4208 9.4208 0 0 1-.2598-2.1936c0-5.237 4.2749-9.483 9.5475-9.483zM8.6443 7.0036c-.4838.0043-.9503.2667-1.1934.7227-.3536.6633-.1006 1.4873.5645 1.84.351.1862.4883-.5261.836-.6485.3107-.1095.841.399 1.0078.086.3536-.6634.1025-1.4874-.5625-1.84a1.3659 1.3659 0 0 0-.6524-.1602Zm6.8403 0c-.2199-.002-.4426.05-.6504.1602-.665.3526-.9181 1.1766-.5645 1.84.1669.313.6971-.1955 1.0079-.086.3476.1224.4867.8347.838.6485.6649-.3527.916-1.1767.5624-1.84-.243-.456-.7096-.7184-1.1934-.7227Zm-9.7565 1.418a.8768.8768 0 0 0-.877.877c0 .4846.3925.877.877.877a.8768.8768 0 0 0 .877-.877.8768.8768 0 0 0-.877-.877zm12.6434 0c-.4845 0-.879.3925-.879.877 0 .4846.3945.877.879.877a.8768.8768 0 0 0 .877-.877.8768.8768 0 0 0-.877-.877zM8.7927 11.459c-.179-.003-.2793.1107-.2793.416 0 .8097.3874 2.125 1.4279 2.924.207-.7123 1.3453-1.2832 1.5079-1.2012.2315.1167.2191.4417.6074.7266.3884-.285.374-.6098.6056-.7266.1627-.082 1.3009.4889 1.5079 1.2012 1.0404-.799 1.4278-2.1144 1.4278-2.924 0-1.2212-1.583.6402-3.5413.6485-1.4686-.0061-2.7266-1.0558-3.2639-1.0645zM4.312 14.4768c.5792.365 1.6964 2.2751 2.1056 3.0177.1371.2488.371.3536.582.3536.4188 0 .7465-.4138.0391-.9395-1.0636-.791-.6914-2.0846-.1836-2.1642a.4302.4302 0 0 1 .0664-.004c.4616 0 .666.7892.666.7892s.5959 1.4898 1.6213 2.508c.942.9356 1.062 1.703.4961 2.6661-.0164-.004-.0159.0236-.1484.2149-.1853.2673-.4322.4688-.7188.6152-.5062.2269-1.1397.2696-1.7833.2696-1.037 0-2.1017-.1824-2.6975-.336-.0293-.0075-3.6505-.9567-3.1916-1.8224.0771-.1454.2033-.2031.3633-.2031.6463 0 1.823.9551 2.3283.9551.113 0 .196-.0865.2285-.2031.2249-.8045-3.2787-1.0522-2.9846-2.1642.0519-.1967.193-.2757.3907-.2754.854 0 2.7704 1.4923 3.172 1.4923.0307 0 .0525-.0085.0645-.0274.2012-.3227.1096-.5865-1.3087-1.4395-1.4182-.8533-2.4315-1.329-1.8653-1.9416.0651-.0707.1574-.1015.2695-.1015.8611.0002 2.8948 1.84 2.8948 1.84s.5487.5683.8809.5683c.0762 0 .1416-.0315.1855-.1054.2355-.3946-2.1858-2.2183-2.3224-2.971-.0926-.51.0641-.7676.3555-.7676-.0006.008.1701-.0285.4942.1759zm16.2257.5918c-.1366.7526-2.5579 2.5764-2.3224 2.9709.044.074.1092.1055.1855.1055.3321 0 .881-.5684.881-.5684s2.0336-1.8397 2.8947-1.84c.1121 0 .2044.0308.2695.1016.5662.6125-.447 1.0882-1.8653 1.9415-1.4183.853-1.51 1.1168-1.3087 1.4396.012.0188.0337.0273.0644.0273.4016 0 2.3181-1.4923 3.1721-1.4923.1977-.0002.3388.0787.3907.2754.294 1.112-3.2095 1.3597-2.9846 2.1642.0325.1166.1156.2032.2285.2032.5054 0 1.682-.9552 2.3283-.9552.16 0 .2862.0577.3633.2032.459.8656-3.1623 1.8149-3.1916 1.8224-.5958.1535-1.6605.336-2.6975.336-.6351 0-1.261-.0409-1.7638-.2599-.2949-.1472-.5488-.3516-.7383-.625-.0411-.0682-.1026-.1476-.1426-.205-.5726-.9679-.455-1.7371.4903-2.676 1.0254-1.0182 1.6212-2.508 1.6212-2.508s.2044-.7891.666-.7891a.4318.4318 0 0 1 .0665.0039c.5078.0796.88 1.3732-.1836 2.1642-.7074.5257-.3797.9395.039.9395.211 0 .445-.1047.5821-.3535.4092-.7426 1.5264-2.6527 2.1056-3.0178.5588-.3524.99-.1816.8497.5918z"/></svg>Hugging Face</a></p>
+</div>
+</article>
+<article class="paper">
+<video data-f="assets/pictures/repair" data-p=".png" width="232" height="158" muted playsinline preload="none" role="img" aria-label="Seven models change places between a test and its corrected version."></video>
+<div>
+<h3><a href="papers/repair-history/">A Score Should Travel With Its Repair History</a></h3>
+<p>An estimated 6.49% of the questions in MMLU, one of the most cited exams in AI, contain errors. I read 77 passages in 16 model reports that give a score from the MMLU family. None of them mentions errors next to it.</p>
+<p class="q">NeurIPS 2026 workshop, AI for Meta-Science</p>
+<p class="go"><a href="https://doi.org/10.31235/osf.io/7bg8r_v2"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z" /> <path d="M14 2v5a1 1 0 0 0 1 1h5" /> <path d="M10 9H8" /> <path d="M16 13H8" /> <path d="M16 17H8" /></svg>Paper</a><a href="https://github.com/louisyzhu/score-repair-history"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m18 16 4-4-4-4" /> <path d="m6 8-4 4 4 4" /> <path d="m14.5 4-5 16" /></svg>Code and data</a></p>
+</div>
+</article>
+<article class="paper">
+<video data-f="assets/pictures/silent" data-p=".png" width="232" height="158" muted playsinline preload="none" role="img" aria-label="392 squares in three groups, for changes spelled out, named by topic and not mentioned."></video>
+<div>
+<h3><a href="papers/silent-revision/">Silent Revision</a></h3>
+<p>AI companies publish safety commitments, and later they revise them. I compared the versions commitment by commitment. For 64% of 392 material changes, the company&rsquo;s own account doesn&rsquo;t tell you what changed (95% interval 59% to 69%).</p>
+<p class="q">arXiv, 2026. Under review.</p>
+<p class="go"><a href="https://arxiv.org/abs/2609.08789"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z" /> <path d="M14 2v5a1 1 0 0 0 1 1h5" /> <path d="M10 9H8" /> <path d="M16 13H8" /> <path d="M16 17H8" /></svg>arXiv</a><a href="https://github.com/louisyzhu/frontier-safety-framework-corpus"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m18 16 4-4-4-4" /> <path d="m6 8-4 4 4 4" /> <path d="m14.5 4-5 16" /></svg>Code and data</a></p>
+</div>
+</article>
+<article class="paper">
+<video data-f="assets/pictures/judges" data-p=".png" width="232" height="158" muted playsinline preload="none" role="img" aria-label="Verdicts on twelve answers slide into rows and become points."></video>
+<div>
+<h3><a href="papers/llm-judges/">Three Ways Classical Test Theory Can Mislead About LLM Judges</a></h3>
+<p>AI now marks AI&rsquo;s homework. Three classic statistics look as if they tell you how good the marker is, and none of them does. Two of them even rate a perfect marker below the real one.</p>
+<p class="q">arXiv, 2026</p>
+<p class="go"><a href="https://arxiv.org/abs/2609.29709"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z" /> <path d="M14 2v5a1 1 0 0 0 1 1h5" /> <path d="M10 9H8" /> <path d="M16 13H8" /> <path d="M16 17H8" /></svg>arXiv</a><a href="https://github.com/louisyzhu/llm-judge-reliability"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m18 16 4-4-4-4" /> <path d="m6 8-4 4 4 4" /> <path d="m14.5 4-5 16" /></svg>Code and data</a></p>
+</div>
+</article>
+</div>
+<p style="margin-top:18px">There&rsquo;s more, on economics and on work. <a href="papers/">See everything</a>.</p>
+</section>
+<section id="hello">
+<h2>Say hello</h2>
+<p class="lede">My email address is right here, in Morse code. (The spam bots are welcome to have a go too.) It starts with my first name, and the same code is always the same letter. In a hurry? <a href="https://www.linkedin.com/in/yiven-z">LinkedIn</a> works as well.</p>
+<ol class="morse" data-m=".-.. --- ..- .. ... .-.-.- --.. .... ..- / .--.-. --- .. .. .-.-.- --- -..- .-.-.- .- -.-. .-.-.- ..- -.-"></ol>
+<p class="won" hidden></p>
+<p class="keys"><button class="btn" id="play" type="button"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13v4" /> <path d="M14 13v4" /> <path d="M18 13v4" /> <path d="M2 13h20" /> <path d="M22 11.5A3.5 3.5 0 0 0 18.5 8a3.52 3.52 0 0 1-3.173-2A7 7 0 0 0 2 9v10a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2z" /> <path d="M6 13v4" /></svg><span>Play it</span></button><button class="btn" id="hint" type="button"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5" /> <path d="M9 18h6" /> <path d="M10 22h4" /></svg>Give me a letter</button></p>
+<p class="hear sr" aria-live="polite"></p>
+</section>
 </main>
-
-<aside class="outro">
-  <p>A benchmark score gets treated as evidence of capability, of safety, of value. The claims built on it carry real weight, deciding what gets deployed, what it costs, and how it is regulated. Everything on this site is after one question. <em>What licenses the step from score to claim?</em></p>
-</aside>
-
-<footer class="page-footer">
-  <div class="foot-grid">
-    <div>
-      <p class="foot-name">Louis Yiven Zhu</p>
-      <p class="foot-sub">Oxford Internet Institute</p>
-    </div>
-    <nav class="foot-toc" aria-label="Footer">
-      <a href="#research">Research</a>
-      <a href="#experience">Experience</a>
-      <a href="#talks">Talks &amp; community</a>
-      <a href="#recognition">Recognition</a>
-      <a href="#ask">Ask me anything</a>
-    </nav>
-    <div class="foot-contact">
-      <a class="email-card" href="mailto:louis.zhu@oii.ox.ac.uk"><svg class="icon"><use href="#i-mail"/></svg>Email me</a>
-    </div>
-  </div>
-  <p class="foot-legal">&copy; 2026 Louis Yiven Zhu &middot; All rights reserved</p>
-</footer>
-
-<script src="banner.js?v=20261224b"></script>
-<script src="site.js?v=20261224c"></script>
-<script src="ask.js?v=20261224d"></script>
+<footer><span>Louis Yiven Zhu, Oxford</span><p class="icons"><a href="https://scholar.google.com/citations?user=XCeO1nIAAAAJ&amp;hl=en" title="Google Scholar" aria-label="Google Scholar"><svg class="i" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5.242 13.769L0 9.5 12 0l12 9.5-5.242 4.269C17.548 11.249 14.978 9.5 12 9.5c-2.977 0-5.548 1.748-6.758 4.269zM12 10a7 7 0 1 0 0 14 7 7 0 0 0 0-14z"/></svg></a><a href="https://github.com/louisyzhu" title="GitHub" aria-label="GitHub"><svg class="i" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></a><a href="https://www.linkedin.com/in/yiven-z" title="LinkedIn" aria-label="LinkedIn"><svg class="i" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></a><a href="https://orcid.org/0009-0001-5579-0340" title="ORCID" aria-label="ORCID"><svg class="i" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.372 0 0 5.372 0 12s5.372 12 12 12 12-5.372 12-12S18.628 0 12 0zM7.369 4.378c.525 0 .947.431.947.947s-.422.947-.947.947a.95.95 0 0 1-.947-.947c0-.525.422-.947.947-.947zm-.722 3.038h1.444v10.041H6.647V7.416zm3.562 0h3.9c3.712 0 5.344 2.653 5.344 5.025 0 2.578-2.016 5.025-5.325 5.025h-3.919V7.416zm1.444 1.303v7.444h2.297c3.272 0 4.022-2.484 4.022-3.722 0-2.016-1.284-3.722-4.097-3.722h-2.222z"/></svg></a><a href="https://huggingface.co/louisyzhu" title="Hugging Face" aria-label="Hugging Face"><svg class="i" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M1.4446 11.5059c0 1.1021.1673 2.1585.4847 3.1563-.0378-.0028-.0691-.0058-.1058-.0058-.4209 0-.8015.16-1.0704.4512-.3454.3737-.4984.8335-.4316 1.293a1.576 1.576 0 0 0 .2148.5978c-.2319.1864-.4018.4456-.4844.7578-.0646.2448-.131.7543.2149 1.2794a1.4552 1.4552 0 0 0-.0625.1055c-.208.3923-.2207.8372-.0371 1.25.2783.6258.9696 1.1175 2.3126 1.6467.8356.3292 1.5988.5411 1.6056.543 1.1046.2847 2.104.4277 2.969.4277 1.4173 0 2.4754-.3849 3.1525-1.1446 1.538.2651 2.791.1403 3.592.006.6773.7555 1.7332 1.1387 3.1467 1.1387.8649 0 1.8643-.143 2.969-.4278.0068-.0019.77-.2138 1.6056-.543 1.343-.5292 2.0343-1.0208 2.3126-1.6466.1836-.4129.171-.8577-.037-1.25a1.4685 1.4685 0 0 0-.0626-.1056c.346-.525.2795-1.0346.2149-1.2793-.0826-.3122-.2525-.5714-.4844-.7579.11-.1816.1831-.3788.2148-.5977.0669-.4595-.0862-.9193-.4316-1.293-.2688-.2913-.6495-.4513-1.0704-.4513-.0209 0-.0376.0008-.0588.0018.3162-.9966.4846-2.0518.4846-3.1523 0-5.807-4.7362-10.5144-10.5789-10.5144-5.8426 0-10.5788 4.7073-10.5788 10.5144Zm10.5788-9.4831c5.2727 0 9.5476 4.246 9.5476 9.483a9.4201 9.4201 0 0 1-.2696 2.2365c-.0039-.0047-.0079-.011-.0117-.0156-.274-.3255-.6679-.5059-1.1075-.5059-.352 0-.714.1155-1.0763.3438-.2403.1517-.5058.422-.7793.7598-.2534-.3492-.608-.5832-1.0137-.6465a1.5174 1.5174 0 0 0-.2344-.0176c-.9263 0-1.4828.7993-1.6935 1.5177-.1046.2426-.6065 1.3482-1.3614 2.0978-1.1681 1.1601-1.4458 2.3534-.8396 3.6382-.843.1029-1.5836.0927-2.365-.006.5906-1.212.3626-2.4388-.8426-3.6322-.755-.7496-1.2568-1.8552-1.3614-2.0978-.2107-.7184-.7673-1.5177-1.6935-1.5177-.078 0-.1568.0054-.2344.0176-.4057.0633-.7604.2973-1.0137.6465-.2735-.3379-.539-.6081-.7794-.7598-.3622-.2283-.7243-.3438-1.0762-.3438-.4266 0-.8094.171-1.0821.4786a9.4208 9.4208 0 0 1-.2598-2.1936c0-5.237 4.2749-9.483 9.5475-9.483zM8.6443 7.0036c-.4838.0043-.9503.2667-1.1934.7227-.3536.6633-.1006 1.4873.5645 1.84.351.1862.4883-.5261.836-.6485.3107-.1095.841.399 1.0078.086.3536-.6634.1025-1.4874-.5625-1.84a1.3659 1.3659 0 0 0-.6524-.1602Zm6.8403 0c-.2199-.002-.4426.05-.6504.1602-.665.3526-.9181 1.1766-.5645 1.84.1669.313.6971-.1955 1.0079-.086.3476.1224.4867.8347.838.6485.6649-.3527.916-1.1767.5624-1.84-.243-.456-.7096-.7184-1.1934-.7227Zm-9.7565 1.418a.8768.8768 0 0 0-.877.877c0 .4846.3925.877.877.877a.8768.8768 0 0 0 .877-.877.8768.8768 0 0 0-.877-.877zm12.6434 0c-.4845 0-.879.3925-.879.877 0 .4846.3945.877.879.877a.8768.8768 0 0 0 .877-.877.8768.8768 0 0 0-.877-.877zM8.7927 11.459c-.179-.003-.2793.1107-.2793.416 0 .8097.3874 2.125 1.4279 2.924.207-.7123 1.3453-1.2832 1.5079-1.2012.2315.1167.2191.4417.6074.7266.3884-.285.374-.6098.6056-.7266.1627-.082 1.3009.4889 1.5079 1.2012 1.0404-.799 1.4278-2.1144 1.4278-2.924 0-1.2212-1.583.6402-3.5413.6485-1.4686-.0061-2.7266-1.0558-3.2639-1.0645zM4.312 14.4768c.5792.365 1.6964 2.2751 2.1056 3.0177.1371.2488.371.3536.582.3536.4188 0 .7465-.4138.0391-.9395-1.0636-.791-.6914-2.0846-.1836-2.1642a.4302.4302 0 0 1 .0664-.004c.4616 0 .666.7892.666.7892s.5959 1.4898 1.6213 2.508c.942.9356 1.062 1.703.4961 2.6661-.0164-.004-.0159.0236-.1484.2149-.1853.2673-.4322.4688-.7188.6152-.5062.2269-1.1397.2696-1.7833.2696-1.037 0-2.1017-.1824-2.6975-.336-.0293-.0075-3.6505-.9567-3.1916-1.8224.0771-.1454.2033-.2031.3633-.2031.6463 0 1.823.9551 2.3283.9551.113 0 .196-.0865.2285-.2031.2249-.8045-3.2787-1.0522-2.9846-2.1642.0519-.1967.193-.2757.3907-.2754.854 0 2.7704 1.4923 3.172 1.4923.0307 0 .0525-.0085.0645-.0274.2012-.3227.1096-.5865-1.3087-1.4395-1.4182-.8533-2.4315-1.329-1.8653-1.9416.0651-.0707.1574-.1015.2695-.1015.8611.0002 2.8948 1.84 2.8948 1.84s.5487.5683.8809.5683c.0762 0 .1416-.0315.1855-.1054.2355-.3946-2.1858-2.2183-2.3224-2.971-.0926-.51.0641-.7676.3555-.7676-.0006.008.1701-.0285.4942.1759zm16.2257.5918c-.1366.7526-2.5579 2.5764-2.3224 2.9709.044.074.1092.1055.1855.1055.3321 0 .881-.5684.881-.5684s2.0336-1.8397 2.8947-1.84c.1121 0 .2044.0308.2695.1016.5662.6125-.447 1.0882-1.8653 1.9415-1.4183.853-1.51 1.1168-1.3087 1.4396.012.0188.0337.0273.0644.0273.4016 0 2.3181-1.4923 3.1721-1.4923.1977-.0002.3388.0787.3907.2754.294 1.112-3.2095 1.3597-2.9846 2.1642.0325.1166.1156.2032.2285.2032.5054 0 1.682-.9552 2.3283-.9552.16 0 .2862.0577.3633.2032.459.8656-3.1623 1.8149-3.1916 1.8224-.5958.1535-1.6605.336-2.6975.336-.6351 0-1.261-.0409-1.7638-.2599-.2949-.1472-.5488-.3516-.7383-.625-.0411-.0682-.1026-.1476-.1426-.205-.5726-.9679-.455-1.7371.4903-2.676 1.0254-1.0182 1.6212-2.508 1.6212-2.508s.2044-.7891.666-.7891a.4318.4318 0 0 1 .0665.0039c.5078.0796.88 1.3732-.1836 2.1642-.7074.5257-.3797.9395.039.9395.211 0 .445-.1047.5821-.3535.4092-.7426 1.5264-2.6527 2.1056-3.0178.5588-.3524.99-.1816.8497.5918z"/></svg></a></p></footer>
+<script src="assets/site.js?v=74c819c1"></script>
 </body>
 </html>

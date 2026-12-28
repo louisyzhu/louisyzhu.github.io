@@ -1,12 +1,13 @@
 # louisyzhu.github.io
 
-Personal website of **Louis Yiven Zhu**, research on the science of AI evaluation.
-Live at [louisyzhu.github.io](https://louisyzhu.github.io/).
+Personal website of **Louis Yiven Zhu**, live at [louisyzhu.github.io](https://louisyzhu.github.io/).
 
-Hand-written HTML, CSS and JavaScript. No frameworks, no build step, no trackers.
-The banner is an interactive ASCII illustration rendered live in vanilla JS; it encodes no data.
+Plain HTML, CSS and JavaScript, with no framework, no trackers and no third-party requests.
 
-Typefaces: Spectral, Public Sans and IBM Plex Mono, self-hosted under the SIL Open Font License.
-Institution logos appear for affiliation only; all rights remain with their owners.
+- `index.html` is the homepage, `experience/` the positions, talks and awards, and `papers/` a page for each paper with its animation.
+- `assets/` holds the shared style, script, typeface, pictures and CV. Every picture and film has a light and a `-dark` version.
+- `papers/silent-revision/ledger.js` quotes passages from AI developers' safety frameworks so that readers can verify the coding. They remain the property of their publishers.
+
+The typeface is Hanken Grotesk, under the SIL Open Font License (`assets/hanken-LICENSE.txt`). Brand icons come from Simple Icons and interface icons from Lucide.
 
 © Louis Yiven Zhu. Content and artwork may not be reused without permission.
